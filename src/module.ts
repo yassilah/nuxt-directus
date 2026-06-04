@@ -179,7 +179,7 @@ async function setupTypes(config: Config, nuxt: Nuxt, logger: ConsolaInstance) {
   addTypeTemplate({
     filename: 'directus/types.d.ts',
     getContents: async () => {
-      let types = ''
+      let types = 'export type Schema = Record<string, unknown>;'
 
       try {
         types = await generateDirectusTypes({
@@ -190,7 +190,7 @@ async function setupTypes(config: Config, nuxt: Nuxt, logger: ConsolaInstance) {
       }
       catch (error) {
         if (!nuxt.options._prepare) {
-          logger.error('Failed to generate Directus types:', error)
+          logger.error('Failed to generate types from Directus. Generating placeholder types.', error)
         }
       }
 
