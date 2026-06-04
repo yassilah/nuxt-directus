@@ -179,7 +179,7 @@ async function setupTypes(config: Config, nuxt: Nuxt, logger: ConsolaInstance) {
   addTypeTemplate({
     filename: 'directus/types.d.ts',
     getContents: async () => {
-      let types = 'export type Schema = Record<string, unknown>;'
+      let types = 'export type Schema = any;'
 
       try {
         types = await generateDirectusTypes({
