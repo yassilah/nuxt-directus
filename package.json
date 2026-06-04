@@ -1,6 +1,6 @@
 {
   "name": "@yassidev/nuxt-directus",
-  "version": "0.0.31",
+  "version": "0.0.33",
   "description": "A Nuxt module for better integration with Directus CMS.",
   "repository": "yassilah/nuxt-directus",
   "license": "MIT",
@@ -58,6 +58,7 @@
     "directus": "^11.17.4",
     "eslint": "^10.4.0",
     "nuxt": "^4.4.6",
+    "oxlint": "^1.68.0",
     "playwright-core": "^1.60.0",
     "typescript": "~6.0.3",
     "vitest": "^4.1.6",

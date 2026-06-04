@@ -1,5 +1,17 @@
 # Changelog
 
+## v0.0.33
+
+[compare changes](https://github.com/yassilah/nuxt-directus/compare/v0.0.31...v0.0.33)
+
+### 🏡 Chore
+
+- **release:** V0.0.31 ([51d8854](https://github.com/yassilah/nuxt-directus/commit/51d8854))
+
+### ❤️ Contributors
+
+- Yasser Lahbibi ([@yassilah](https://github.com/yassilah))
+
 ## v0.0.31
 
 [compare changes](https://github.com/yassilah/nuxt-directus/compare/v0.0.30...v0.0.31)
