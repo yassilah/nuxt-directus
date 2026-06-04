@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.0.35
+
+[compare changes](https://github.com/yassilah/nuxt-directus/compare/v0.0.34...v0.0.35)
+
 ## v0.0.34
 
 [compare changes](https://github.com/yassilah/nuxt-directus/compare/v0.0.33...v0.0.34)

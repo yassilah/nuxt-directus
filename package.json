@@ -1,6 +1,6 @@
 {
   "name": "@yassidev/nuxt-directus",
-  "version": "0.0.34",
+  "version": "0.0.35",
   "description": "A Nuxt module for better integration with Directus CMS.",
   "repository": "yassilah/nuxt-directus",
   "license": "MIT",
@@ -44,6 +44,11 @@
     "failOnWarn": false
   },
   "devDependencies": {
+    "ufo": "latest",
+    "consola": "latest",
+    "h3": "latest",
+    "defu": "latest",
+    "chokidar": "latest",
     "@nuxt/devtools": "4.0.0-alpha.4",
     "@nuxt/eslint": "1.15.2",
     "@nuxt/eslint-config": "^1.15.2",
