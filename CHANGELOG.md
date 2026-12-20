@@ -1,5 +1,23 @@
 # Changelog
 
+## v0.0.37
+
+[compare changes](https://github.com/yassilah/nuxt-directus/compare/v0.0.33...v0.0.37)
+
+### 🩹 Fixes
+
+- **i18n:** Ship the locales as files in a static build, instead of having every browser fetch them from Directus ([768f9a2](https://github.com/yassilah/nuxt-directus/commit/768f9a2))
+
+### 🏡 Chore
+
+- **release:** V0.0.33 ([80b25fb](https://github.com/yassilah/nuxt-directus/commit/80b25fb))
+- **release:** V0.0.34 ([147dc95](https://github.com/yassilah/nuxt-directus/commit/147dc95))
+- **release:** V0.0.35 ([032ad6e](https://github.com/yassilah/nuxt-directus/commit/032ad6e))
+
+### ❤️ Contributors
+
+- Yasser Lahbibi ([@yassilah](https://github.com/yassilah))
+
 ## v0.0.35
 
 [compare changes](https://github.com/yassilah/nuxt-directus/compare/v0.0.34...v0.0.35)
