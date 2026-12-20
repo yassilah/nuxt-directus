@@ -161,9 +161,14 @@ function setupI18n(config: Config, nuxt: Nuxt & { options: { i18n?: NuxtI18nOpti
   nuxt.hook('i18n:registerModule', (register) => {
     const isStubbing = existsSync(resolve('./runtime/lang/index.ts'))
 
+    /**
+     * A static build ships its locales as files: i18n only prerenders the ones it may cache.
+     */
+    const cache = nuxt.options.nitro.static || undefined
+
     const locales = codes.map(code => ({
       code,
-      file: isStubbing ? 'index.ts' : 'index.js',
+      file: { path: isStubbing ? 'index.ts' : 'index.js', cache },
     }))
 
     register({ langDir: resolve('./runtime/lang'), locales })
